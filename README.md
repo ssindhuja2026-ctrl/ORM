@@ -45,7 +45,7 @@ class Cars(models.Model):
 
 class CarsAdmin(admin.ModelAdmin):
     list_display=('mid','mname','collection','year','rating')
-    ~~~
+~~~
 
 
 ## OUTPUT
